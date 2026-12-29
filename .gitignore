@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Wrangler & local secrets
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+wrangler.local.jsonc
+
+# Build & test outputs
+dist/
+coverage/
+worker-configuration.d.ts
+
+# OS & editor files
+.DS_Store
+*.log
